@@ -1,0 +1,33 @@
+{
+    "title": "Quizz Manga/Animes",
+    "minimum_score": 4,
+    "success": "Bravo",
+    "fail": "Dommage",
+    "questions": [
+        {
+            "question": "Quel est le nom de Naruto ?",
+            "choices": ["Azumaki", "Uzumaki", "Uzamaki", "Azamaki"],
+            "answer": "Uzumaki"
+        },
+        {
+            "question": "JJK ?",
+            "choices": ["Jujutsu Kaisen", "Jujitsu Kaisen", "Jijutsu Kaisen", "Jujiju Kaisen"],
+            "answer": "Jujutsu Kaisen"
+        },
+        {
+            "question": "Qui ne possède pas de Fruit du démon ?",
+            "choices": ["Rocks D. Xebec", "Loki", "Kaido", "Doflamingo"],
+            "answer": "Rocks D. Xebec"
+        },
+        {
+            "question": "Perso principal de Chainsaw Man ?",
+            "choices": ["Yuji", "Yeji", "Danji", "Denji"],
+            "answer": "Denji"
+        },
+        {
+            "question": "'Ore wa ______ ou ni naru !'",
+            "choices": ["Kaizuku", "Kazuku", "Kaizoku", "Kazoku"],
+            "answer": "Kaizoku"
+        }
+    ]
+}
