@@ -2,7 +2,7 @@
     "title": "Quizz Manga/Animes",
     "minimum_score": 4,
     "success": "Bravo",
-    "fail": "Dommage",
+    "fail": "Perdu",
     "questions": [
         {
             "question": "Quel est le nom de Naruto ?",

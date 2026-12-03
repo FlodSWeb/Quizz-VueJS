@@ -2,7 +2,7 @@
     <div class="question">
         <h3>{{ question.question }}</h3>
         <ul>
-            <li v-for="(choice, index) in question.choices" :key="choice">
+            <li v-for="(choice, index) in randomArray" :key="choice">
                 <label :for="`answer${index}`">
                     <input :id="`answer${index}`" type="radio" name="answer" v-model="answer" :value="choice">
                     {{ choice }}
@@ -14,6 +14,7 @@
 </template>
 
 <script setup>
+import { shuffleArray } from '@/functions';
 import { computed, ref } from 'vue';
 
 const props = defineProps({
@@ -25,6 +26,7 @@ const hasAnswer = computed(() => answer.value !== null)
 // watch(() => props.question, () => {
 //     answer.value = null
 // })
+const randomArray = computed(() => shuffleArray(props.question.choices))
 </script>
 
 <style>

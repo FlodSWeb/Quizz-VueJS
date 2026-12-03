@@ -1,10 +1,10 @@
 <template>
     <div>
-        <h2>{{ quizz.title }}</h2>
+        <h2><a href="https://www.youtube.com/watch?v=pdO0RT8Li5w&list=PLjwdMgw5TTLVQgowwmhNCpXfHMfM9Jove&index=10&t=2144s" target="_blank">{{ quizz.title }}</a></h2>
         <Progression :value="step" :max="quizz.questions.length - 1" />
         <Question :key="question.question" :question="question" v-if="state === 'question'" @answer="addAnswer"/>
         {{ answers }}
-        <Recap v-if="state === 'recap'"/>
+        <Recap v-if="state === 'recap'" :answers="answers" :quizz="quizz"/>
     </div>
 
 </template>
@@ -32,3 +32,10 @@ const addAnswer = (answer) => {
     }
 }
 </script>
+
+<style>
+a {
+    text-decoration: none;
+    color: inherit;
+}
+</style>
